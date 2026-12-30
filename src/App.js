@@ -591,6 +591,7 @@ class App extends React.Component {
       <div className='diagrambuilder-container' >
         <div className='header navbar'>
           <div className="db-header-container">
+            <h1 className="db-main-title">React BPMN Editor</h1>
             <div className="db-diagram-name-container">
               <span id='diagramName' className="db-diagram-name" onClick={this.renameDiagram}>
                 Untitled Diagram
