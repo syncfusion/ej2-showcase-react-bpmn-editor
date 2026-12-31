@@ -584,6 +584,7 @@ class App extends React.Component {
   }
   render() {
     return (<div>
+      <h1>React BPMN Editor</h1>
       <input type="file" id="fileupload" name="UploadFiles"></input>
       <ContextMenuComponent id='designContextMenu' ref={arrangeContextMenu => (this.arrangeContextMenu) = arrangeContextMenu} animationSettings={this.animationSettings} items={this.dropDownDataSources.designMenuItems} onOpen={designContextMenuOpen} cssClass="designMenu" beforeItemRender={beforItem} select={menuclick} beforeClose={() => this.arrangeMenuBeforeClose} />
       <ContextMenuComponent id='editContextMenu' ref={editContextMenu => (this.editContextMenu) = editContextMenu} animationSettings={this.animationSettings} onOpen={editContextMenuOpen} beforeItemRender={beforItem} select={menuclick} items={this.dropDownDataSources.editMenuItems} cssClass="editMenu" beforeClose={() => this.arrangeMenuBeforeClose} />
